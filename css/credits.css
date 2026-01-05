@@ -1,0 +1,70 @@
+main {
+  text-shadow: 
+    /* Cardinal Directions */
+    1px  0px 0 rgb(52, 52, 52),
+    -1px  0px 0 rgb(52, 52, 52),
+    0px  1px 0 rgb(52, 52, 52),
+    0px -1px 0 rgb(52, 52, 52),
+    /* Diagonal Directions */
+    1px  1px 0 rgb(52, 52, 52),
+    -1px -1px 0 rgb(52, 52, 52),
+    1px -1px 0 rgb(52, 52, 52),
+    -1px  1px 0 rgb(52, 52, 52);
+}
+
+.credits-container, 
+.credits-container ul {
+  list-style: none;
+  padding: 0;
+  text-align: center;
+}
+
+/* Major Category Titles */
+.credits-container h2 {
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  margin-top: 50px;
+  margin-bottom: 15px;
+}
+
+/* Sub-Role Titles (e.g., "French", "Artists") */
+.credits-container h3 {
+  text-transform: uppercase;
+  font-size: 0.9em;
+  letter-spacing: 2px;
+  margin-top: 20px;
+  margin-bottom: 10px;
+  opacity: 0.8; /* Slight fade instead of bolding */
+}
+
+/* Individual Names */
+.credits-container li ul li {
+  margin-bottom: 4px;
+}
+
+main > div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+main > div > p {
+  margin: 50px 0px 0px 0px;
+}
+
+
+nav {
+  background-color: #ffd212;
+  box-shadow: 0 0 20px 5px rgba(255, 224, 86, 0.7), 
+              0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.nav-button {
+  background-color: #ffe056;
+}
+
+.nav-button:hover {
+  background-color: #ffeb84;
+}

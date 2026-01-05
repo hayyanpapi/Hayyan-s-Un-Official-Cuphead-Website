@@ -1,0 +1,126 @@
+
+nav {
+  background-color: #ffd212;
+  box-shadow: 0 0 20px 5px rgba(255, 224, 86, 0.7), 
+              0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.nav-button {
+  background-color: #ffe056;
+}
+
+.nav-button:hover {
+  background-color: #ffeb84;
+}
+
+.title {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.title h1 {
+  font-size: 100px;
+}
+
+.intro-p {
+  text-align: center;
+  width: 80vw
+}
+
+.intro-p p {
+  font-size: 45px;
+}
+
+.intro-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.intro-ss {
+  display: grid;
+  width: 80vw;           /* Force it to be the exact width of the screen */
+  margin: 0;
+  padding: 0;
+  gap: 0;                 /* Remove the space between images */
+  
+  /* Desktop: 2 columns to match your screenshot */
+  grid-template-columns: repeat(2, 1fr); 
+}
+
+.intro-ss > div > img {
+  width: 100%;           /* Stretch to fill the half of the screen */
+  height: auto;
+  display: block;        /* Removes the tiny ghost gap at the bottom of images */
+  object-fit: cover;     /* Keeps the images looking crisp without distortion */
+}
+
+.char-head {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.char-head h1 {
+  font-size: 70px;
+}
+
+.characters {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+  text-align: center;
+}
+
+.characters > div > h2 {
+  font-size: 60px;
+}
+
+.characters > div > img {
+  height: 20vw;
+}
+
+.characters > div > p {
+  font-size: 1vw;
+}
+
+.bosses-intro {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+}
+
+.bosses-title > h1 {
+  font-size: 5vw;
+}
+
+.inkwell-heading > h2 {
+  margin: 0px;
+  font-size: 2.5vw;
+}
+
+.bosses-intro > div > div > img {
+  height: 15vw;
+}
+
+.boss img {
+  width: 20vw;
+  height: 20vw;
+  object-fit: cover;
+}
+
+.boss {
+  width: 30vw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.boss > p {
+  font-size: 1vw;
+}

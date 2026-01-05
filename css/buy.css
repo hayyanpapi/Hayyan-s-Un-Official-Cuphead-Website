@@ -1,0 +1,223 @@
+
+nav {
+  background-color: #ffd212;
+  box-shadow: 0 0 20px 5px rgba(255, 224, 86, 0.7), 
+              0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.nav-button {
+  background-color: #ffe056;
+}
+
+.nav-button:hover {
+  background-color: #ffeb84;
+}
+
+.option-1 > div > img {
+  height: 250px;
+  width: 250px;
+  top: 0px;
+}
+
+.option-1 {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: stretch;
+  margin-top: 50px;
+  border: none;
+  border-radius: 30px;
+  overflow: hidden;
+  margin: 40px auto;
+  max-width: 780px;
+}
+
+.base-game-purchase, .dlc-purchase {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  padding: 10px 45px 45px 45px;
+}
+
+.base-game-purchase {
+  background-color: #ffd219;
+}
+
+.dlc-purchase {
+  background-color: #8ce3be;
+}
+
+.base-game-purchase h1, .dlc-purchase h1 {
+  font-size: 80px;
+  margin: 0;
+  padding-top: 49.273px;
+}
+
+.dlc-purchase p {
+  text-shadow: 
+    /* Cardinal Directions */
+    1px  0px 0 rgb(52, 52, 52),
+    -1px  0px 0 rgb(52, 52, 52),
+    0px  1px 0 rgb(52, 52, 52),
+    0px -1px 0 rgb(52, 52, 52),
+    /* Diagonal Directions */
+    1px  1px 0 rgb(52, 52, 52),
+    -1px -1px 0 rgb(52, 52, 52),
+    1px -1px 0 rgb(52, 52, 52),
+    -1px  1px 0 rgb(52, 52, 52);
+}
+
+.base-game-purchase > a > button, .dlc-purchase > a > button {
+  margin: 25px 50px;
+  white-space: nowrap;
+  min-width: 200px;
+  border-radius: 10px;
+  color: white;
+  font-family: 'Pagkaki';
+  flex: 1;
+  font-size: 35px;
+  cursor: pointer;
+  flex-grow: 1;
+  text-shadow: 
+  /* Cardinal Directions */
+   2px  0px 0 black,
+  -2px  0px 0 black,
+   0px  2px 0 black,
+   0px -2px 0 black,
+  /* Diagonal Directions */
+   2px  2px 0 black,
+  -2px -2px 0 black,
+   2px -2px 0 black,
+  -2px  2px 0 black;
+  transition: transform 0.2s ease-in-out, background-color 0.2s; 
+}
+
+.base-game-purchase > a > button {
+  background-color: #fce135;
+  border: #d2bc2c solid 5px;
+}
+
+.dlc-purchase > a > button {
+  background-color: #95dcb6;
+  border: #88c999 solid 5px;
+}
+
+.dlc-purchase > a > button:hover {
+  background-color: #caffe3;
+  box-shadow: 0 0 20px 5px rgba(255, 255, 255, 0.873), 
+              0 4px 10px rgba(0, 0, 0, 0.3);
+  transform: scale(1.05);
+  transition: transform 0.2s ease-in-out, background-color 0.2s, box-shadow 0.2s; 
+}
+
+.base-game-purchase > a > button:hover {
+  background-color: #fee16b;
+  box-shadow: 0 0 20px 5px rgba(255, 255, 255, 0.873), 
+              0 4px 10px rgba(0, 0, 0, 0.3);
+  transform: scale(1.05);
+  transition: transform 0.2s ease-in-out, background-color 0.2s, box-shadow 0.2s; 
+}
+
+.option-2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin-bottom: none;
+}
+
+/* Animation for the Yellow Side (Pulsing Green to Yellow) */
+@keyframes flicker-green {
+  0% { background-color: #95dcb6; border-color: #88c999; }
+  50% { background-color: #f4d03f; border-color: #e1bc2a; }
+  100% { background-color: #95dcb6; border-color: #88c999; }
+}
+
+/* Animation for the Green Side (Pulsing Yellow to Green) */
+@keyframes flicker-yellow {
+  0% { background-color: #f4d03f; border-color: #e1bc2a; }
+  50% { background-color: #95dcb6; border-color: #88c999; }
+  100% { background-color: #f4d03f; border-color: #e1bc2a; }
+}
+
+.option-2 > a > button {
+  padding: 1px 6px;
+  white-space: nowrap;
+  min-width: 200px;
+  border-radius: 10px;
+  color: white;
+  font-family: 'Pagkaki';
+  flex: 1;
+  font-size: 35px;
+  cursor: pointer;
+  flex-grow: 1;
+  border: rgb(213, 213, 213) solid 5px;
+  text-shadow: 
+  /* Cardinal Directions */
+   2px  0px 0 black,
+  -2px  0px 0 black,
+   0px  2px 0 black,
+   0px -2px 0 black,
+  /* Diagonal Directions */
+   2px  2px 0 black,
+  -2px -2px 0 black,
+   2px -2px 0 black,
+  -2px  2px 0 black;
+  transition: transform 0.2s ease-in-out, background-color 0.2s, box-shadow 0.2s; 
+}
+
+.option-2 > a > button:hover {
+  animation: flicker-yellow 0.6s infinite;
+  transform: scale(1.05);
+  box-shadow: 0 0 20px 5px rgba(255, 255, 255, 0.873), 
+              0 4px 10px rgba(0, 0, 0, 0.3);
+  transition: transform 0.2s ease-in-out, background-color 0.2s, box-shadow 0.2s; 
+}
+
+.option-2 > p {
+    margin-top: 5px;
+    font-size: 20px;
+    text-shadow: 
+    /* Cardinal Directions */
+    1px  0px 0 rgb(100, 100, 100),
+    -1px  0px 0 rgb(100, 100, 100),
+    0px  1px 0 rgb(100, 100, 100),
+    0px -1px 0 rgb(100, 100, 100),
+    /* Diagonal Directions */
+    1px  1px 0 rgb(100, 100, 100),
+    -1px -1px 0 rgb(100, 100, 100),
+    1px -1px 0 rgb(100, 100, 100),
+    -1px  1px 0 rgb(100, 100, 100);
+}
+
+.purchase-options {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin-bottom: 80px;
+  margin-top: 15px;
+}
+
+
+.operating-systems {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+}
+
+.websites img, .operating-systems img {
+  height: 80px;
+}
+
+.websites img, .operating-systems img {
+  margin: 0px 15px;
+}
+
+#bundle-section {
+  /* This ensures there is a 50px gap at the top after scrolling */
+  scroll-margin-top: 50px; 
+}

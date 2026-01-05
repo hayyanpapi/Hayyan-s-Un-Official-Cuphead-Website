@@ -1,0 +1,123 @@
+@font-face {
+  font-family: 'Pagkaki';
+  src: url(/fonts/PAGKAKI-Regular.ttf) format('truetype');
+}
+
+* {
+  box-sizing: border-box;
+}
+
+main {
+  padding-top: 140px;
+  -webkit-animation: slide-in-blurred-top 0.6s cubic-bezier(0.230, 1.000, 0.320, 1.000) both;
+	        animation: slide-in-blurred-top 0.6s cubic-bezier(0.230, 1.000, 0.320, 1.000) both;
+}
+
+body {
+  background-color: #ffcb04;
+  font-family: 'Pagkaki';
+  margin: 0;
+  padding: 0;
+
+    /* Adds a bold black outline to the text to match the theme of Cuphead much better */
+  text-shadow: 
+  /* Cardinal Directions */
+   2px  0px 0 black,
+  -2px  0px 0 black,
+   0px  2px 0 black,
+   0px -2px 0 black,
+  /* Diagonal Directions */
+   2px  2px 0 black,
+  -2px -2px 0 black,
+   2px -2px 0 black,
+  -2px  2px 0 black;
+
+  color: white;
+
+}
+
+main {
+  padding-top: 140px;
+}
+
+footer {
+  padding: 20px 0px;
+  font-size: 18px;
+  background-color: #cea915;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  bottom: 0;
+  right: 0;
+  left: 0;
+  text-shadow: 
+  /* Cardinal Directions */
+   1px  0px 0 gray,
+  -1px  0px 0 gray,
+   0px  1px 0 gray,
+   0px -1px 0 gray,
+  /* Diagonal Directions */
+   1px  1px 0 gray,
+  -1px -1px 0 gray,
+   1px -1px 0 gray,
+  -1px  1px 0 gray;
+}
+
+footer img {
+  margin-top: 10px;
+  height: 40px;
+  width: auto;
+  margin: 10px;
+}
+
+footer p {
+  margin: 5px;
+}
+
+@-webkit-keyframes slide-in-blurred-top {
+  0% {
+    -webkit-transform: translateY(-1000px) scaleY(2.5) scaleX(0.2);
+            transform: translateY(-1000px) scaleY(2.5) scaleX(0.2);
+    -webkit-transform-origin: 50% 0%;
+            transform-origin: 50% 0%;
+    -webkit-filter: blur(40px);
+            filter: blur(40px);
+    opacity: 0;
+  }
+  100% {
+    -webkit-transform: translateY(0) scaleY(1) scaleX(1);
+            transform: translateY(0) scaleY(1) scaleX(1);
+    -webkit-transform-origin: 50% 50%;
+            transform-origin: 50% 50%;
+    -webkit-filter: blur(0);
+            filter: blur(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slide-in-blurred-top {
+  0% {
+    -webkit-transform: translateY(-1000px) scaleY(2.5) scaleX(0.2);
+            transform: translateY(-1000px) scaleY(2.5) scaleX(0.2);
+    -webkit-transform-origin: 50% 0%;
+            transform-origin: 50% 0%;
+    -webkit-filter: blur(40px);
+            filter: blur(40px);
+    opacity: 0;
+  }
+  100% {
+    -webkit-transform: translateY(0) scaleY(1) scaleX(1);
+            transform: translateY(0) scaleY(1) scaleX(1);
+    -webkit-transform-origin: 50% 50%;
+            transform-origin: 50% 50%;
+    -webkit-filter: blur(0);
+            filter: blur(0);
+    opacity: 1;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}

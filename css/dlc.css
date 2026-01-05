@@ -1,0 +1,207 @@
+main {
+  padding-top: 200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+main h1 {
+  font-size: 80px;
+}
+
+body {
+  background-color: #bae9c7;
+}
+
+footer {
+  background-color: #88c999;
+}
+
+nav {
+  background-color: #a0e1c1;
+  box-shadow: 0 0 20px 5px rgba(121, 255, 188, 0.873), 
+              0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.nav-button {
+  background-color: #95dcb6;
+}
+
+.nav-button:hover {
+  background-color: #b8edc4;
+}
+
+.dlc-title-img {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+    
+  /* Forces the container of the image to be match the full width of the screen */
+  width: 100%; 
+  max-width: 100%; 
+    
+  margin: 0 0 200px 0; 
+  z-index: 50;
+  overflow: hidden;
+}
+
+.dlc-title-img img {
+  /* This makes the image stretch to the container's width */
+  width: 100%;
+  height: auto;   /* Keeps the image from looking squished */
+  display: block; /* Removes tiny gaps at the bottom of the image */
+
+    /* This creates a fade at the top (0% to 15%) and the bottom (85% to 100%) */
+  -webkit-mask-image: linear-gradient(
+    to bottom, 
+    transparent 0%, 
+    black 15%, 
+    black 85%, 
+    transparent 100%
+  );
+  mask-image: linear-gradient(
+    to bottom, 
+    transparent 0%, 
+    black 15%, 
+    black 85%, 
+    transparent 100%
+  );
+}
+
+.dlc-map > img {
+  width: 1000px;
+}
+
+.dlc-map > p {
+  font-size: 30px;
+  width: 1100px;
+  margin-bottom: 30px;
+}
+
+.new-character > h2 {
+  font-size: 45px;
+}
+
+.new-character > h1 {
+  font-size: 60px;
+}
+
+.new-character {
+  width: 1000px;
+}
+
+.new-character > p {
+  font-size: 25px;
+}
+
+.bosses-intro h1 {
+  margin-bottom: 0px;
+}
+
+.bosses-intro p {
+  font-size: 25px;
+}
+
+.bosses-intro {
+  margin-bottom: 50px;
+}
+
+.boss-image {
+  height: 250px;
+}
+
+.boss-1 p, .boss-2 p, .boss-3 p, .boss-4 p, .boss-5 p, .boss-6 p {
+  width: 300px;
+}
+
+.boss-1, .boss-2, .boss-3, .boss-4, .boss-5, .boss-6 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin-bottom: 50px;
+}
+
+
+.bosses {
+  width: 1000px;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  flex-direction: row;
+  margin-bottom: 150px;
+}
+
+.new-weapon-1, .new-weapon-2, .new-weapon-3, .charm-1, .charm-2, .charm-3 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin-bottom: 50px;
+}
+
+.new-weapon-1 p, .new-weapon-2 p, .new-weapon-3 p, .charm-1 p, .charm-2 p, .charm-3 p {
+  width: 400px;
+}
+
+.the-weapons, .the-charms {
+  width: 1000px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+  margin-left: 150px;
+  width: 1000px;
+}
+
+.new-weapons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.buy {
+  margin-top: 150px;
+  margin-bottom: 150px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.buy-button {
+  width: 500px;
+  height: 250px;
+  background-color: #95dcb6;
+  border: #88c999 solid 10px;
+  border-radius: 15px;
+  color: white;
+  font-family: 'Pagkaki';
+  flex: 1;
+  font-size: 35px;
+  cursor: pointer;
+  flex-grow: 1;
+  text-shadow: 
+  /* Cardinal Directions */
+   2px  0px 0 black,
+  -2px  0px 0 black,
+   0px  2px 0 black,
+   0px -2px 0 black,
+  /* Diagonal Directions */
+   2px  2px 0 black,
+  -2px -2px 0 black,
+   2px -2px 0 black,
+  -2px  2px 0 black;
+  transition: transform 0.2s ease-in-out, background-color 0.2s; 
+}
+
+.buy-button:hover {
+  background-color: #caffe3;
+  box-shadow: 0 0 20px 5px rgba(255, 255, 255, 0.873), 
+              0 4px 10px rgba(0, 0, 0, 0.3);
+  transform: scale(1.05);
+  transition: transform 0.2s ease-in-out, background-color 0.2s, box-shadow 0.2s; 
+}

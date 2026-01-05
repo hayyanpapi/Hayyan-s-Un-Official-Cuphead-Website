@@ -1,0 +1,180 @@
+.title-banner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    
+    /* Forces the container of the image to be match the full width of the screen */
+    width: 100%; 
+    max-width: 100%; 
+    
+    margin: 0 0 200px 0; 
+    z-index: 50;
+    overflow: hidden;
+}
+
+.title-banner img {
+    /* This makes the image stretch to the container's width */
+    width: 100%;
+    height: auto;   /* Keeps the image from looking squished */
+    display: block; /* Removes tiny gaps at the bottom of the image */
+
+    /* This creates a fade at the top (0% to 15%) and the bottom (85% to 100%) */
+    -webkit-mask-image: linear-gradient(
+        to bottom, 
+        transparent 0%, 
+        black 15%, 
+        black 85%, 
+        transparent 100%
+    );
+    mask-image: linear-gradient(
+        to bottom, 
+        transparent 0%, 
+        black 15%, 
+        black 85%, 
+        transparent 100%
+    );
+}
+
+/* You likely don't need a specific width in the media query anymore 
+   since 100% handles all screen sizes automatically */
+@media (max-width: 600px) {
+  .title-banner img {
+    width: 100%;
+    height: auto;
+  }
+}
+
+.introduction {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 60px; 
+  padding: 40px 20px;
+}
+
+.title-section {
+  margin-bottom: 70px; 
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.title-section h1 {
+  font-size: 100px;
+  margin-bottom: 0px;
+
+    text-shadow: 
+    /* Cardinal Directions */
+    3px  0px 0 black,
+    -3px  0px 0 black,
+    0px  3px 0 black,
+    0px -3px 0 black,
+    /* Diagonal Directions */
+    3px  3px 0 black,
+    -3px -3px 0 black,
+    3px -3px 0 black,
+    -3px  3px 0 black;
+}
+
+.title-section p {
+  font-size: 30px;
+  max-width: 800px;
+  margin: 0px 0px 50px 0px;
+
+  text-shadow: 
+    /* Cardinal Directions */
+    2px  0px 0 gray,
+    -2px  0px 0 gray,
+    0px  2px 0 gray,
+    0px -2px 0 gray,
+    /* Diagonal Directions */
+    2px  2px 0 gray,
+    -2px -2px 0 gray,
+    2px -2px 0 gray,
+    -2px  2px 0 gray;
+}
+
+.intro-section {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 80px;
+}
+
+.intro-img {
+  height: 345px;
+  width: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.intro-img img {
+  border-radius: 2.5%;
+}
+
+.intro-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.intro-text h2 {
+  font-size: 50px;
+  top: 0;
+
+
+    text-shadow: 
+    /* Cardinal Directions */
+    2px  0px 0 black,
+    -2px  0px 0 black,
+    0px  2px 0 black,
+    0px -2px 0 black,
+    /* Diagonal Directions */
+    2px  2px 0 black,
+    -2px -2px 0 black,
+    2px -2px 0 black,
+    -2px  2px 0 black;
+}
+
+.intro-text p {
+  font-size: 25px;
+  max-width: 800px;
+
+    text-shadow: 
+    /* Cardinal Directions */
+    1px  0px 0 gray,
+    -1px  0px 0 gray,
+    0px  1px 0 gray,
+    0px -1px 0 gray,
+    /* Diagonal Directions */
+    1px  1px 0 gray,
+    -1px -1px 0 gray,
+    1px -1px 0 gray,
+    -1px  1px 0 gray;
+}
+
+main {
+  margin-bottom: 100px;
+}
+
+nav {
+  background-color: #ffd212;
+  box-shadow: 0 0 20px 5px rgba(255, 224, 86, 0.7), 
+              0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.nav-button {
+  background-color: #ffe056;
+}
+
+.nav-button:hover {
+  background-color: #ffeb84;
+}
